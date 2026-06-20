@@ -25,3 +25,7 @@
 - Mock / Preview: `38999`
 
 詳細は `docs/development.md` を参照してください。
+
+## Local Preview
+
+静的プレビューは `python3 -m http.server 38080` で確認できます。
